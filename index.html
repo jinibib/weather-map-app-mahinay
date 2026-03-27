@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Map Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌤️ Weather & Map Application</h1>
+            <p>Get real-time weather and location information</p>
+        </div>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="cityInput" 
+                    placeholder="Enter city name (e.g., Davao, Tokyo, New York)"
+                    autocomplete="off"
+                >
+                <button id="searchBtn" onclick="searchWeather()">Search</button>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+        </div>
+
+        <div class="content">
+            <!-- Weather Section -->
+            <div class="weather-section">
+                <div id="weatherResult" class="weather-result hidden">
+                    <div class="weather-header">
+                        <h2 id="cityName"></h2>
+                        <p id="weatherDate"></p>
+                    </div>
+                    <div class="weather-info">
+                        <div class="temperature">
+                            <span id="temp"></span>
+                            <p>°C</p>
+                        </div>
+                        <div class="weather-details">
+                            <p><strong>Condition:</strong> <span id="weatherDesc"></span></p>
+                            <p><strong>Humidity:</strong> <span id="humidity"></span>%</p>
+                            <p><strong>Wind Speed:</strong> <span id="windSpeed"></span> m/s</p>
+                            <p><strong>Pressure:</strong> <span id="pressure"></span> hPa</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="loadingSpinner" class="loading-spinner hidden">
+                    <div class="spinner"></div>
+                    <p>Loading weather data...</p>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h3>Location Map</h3>
+                <div id="map"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Powered by OpenWeather API & Google Maps | © 2024</p>
+        </div>
+    </div>
+
+    <!-- Google Maps API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=api"></script>
+    <script src="script.js"></script>
+</body>
+</html>
