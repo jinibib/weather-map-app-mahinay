@@ -32,6 +32,27 @@ weather-map-app-yourname/
 ├── script.js           # JavaScript logic and API integration
 └── README.md           # Project documentation (this file)
 ```
+## Guide Question
+1. How does your application fetch and display data from the API?
+
+The application uses fetch() to send a request to the OpenWeather API using the city entered by the user. It receives the data in JSON format, then extracts the city name, temperature, and weather description and displays them on the webpage.
+
+2. What role does Google Maps play in your system?
+
+Google Maps is used to display the location of the searched city. It uses the coordinates from the weather API to center the map and place a marker showing the exact location.
+
+3. What errors did you encounter and how did you solve them?
+
+I encountered errors like “City not found” and the map not displaying. I solved them by fixing the API request, checking the API key, and improving error handling in JavaScript using try-catch and validating the API response.
+
+4. Why is validation important in API integration?
+
+Validation ensures that the user inputs correct data before sending a request. It helps prevent errors, avoids unnecessary API calls, and improves the overall reliability of the application.
+
+5. How can this system be improved for real-world use?
+
+The system can be improved by adding a better user interface, search suggestions, loading indicators, mobile responsiveness, and more detailed weather information like humidity and wind speed.
+
 
 
 ### Weather Result Display
